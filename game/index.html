@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Maze Expedition</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #070b18; overflow: hidden;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
+  #wrap { height: 100%; display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(900px 520px at 22% 12%, rgba(255,176,66,.16), transparent 60%),
+      radial-gradient(800px 600px at 85% 90%, rgba(64,120,255,.18), transparent 60%),
+      linear-gradient(160deg, #0a1024 0%, #070b18 55%, #05070f 100%); }
+  canvas { display: block; border-radius: 18px; box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(255,200,110,.14);
+    cursor: pointer; touch-action: manipulation; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800" aria-label="Lantern Maze Expedition maze game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
